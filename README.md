@@ -57,6 +57,8 @@ The link between them is a **routed port** (`no switchport`), and both devices s
 
 ## 🗺 Topology
 
+![Network topology](images/topology.png)
+
 ```
                          ┌─────────────────────────┐
                          │    Router0 (R1) 2911    │   ← core layer
@@ -408,6 +410,22 @@ R1(config-router)# no auto-summary
 - [x] Lab 5: SVI + core router with a routed port and EIGRP ✅
 - [ ] EtherChannel
 - [ ] DTP modes, VTP and spanning tree basics
+
+---
+
+## 📸 Screenshots
+
+**SW1 IP route**
+
+![SW1 IP route](images/01-sw1-ip-route.png)
+
+**R1 IP route**
+
+![R1 IP route](images/02-r1-ip-route.png)
+
+**Ping**
+
+![Ping](images/03-ping.png)
 
 ---
 
